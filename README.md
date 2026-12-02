@@ -1,4 +1,4 @@
-## Hi, I'm Hasan 👋
+## Hi, I'm Hasan Zipu.
 
 I'm into **AI and LLM research**: how language and vision models can understand long, messy, real-world video, and how to run them well on ordinary hardware.
 
